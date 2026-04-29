@@ -17,8 +17,8 @@ nav {
 
 /* Logo */
 .logo {
-    width: 45px;
-    height: 45px;
+    width: 50px;
+    height: 50px;
     background: #3b82f6;
     color: white;
     border-radius: 50%;
@@ -26,6 +26,7 @@ nav {
     justify-content: center;
     align-items: center;
     font-weight: bold;
+    font-size: 20px;
 }
 
 /* Menu */
@@ -72,7 +73,7 @@ h1, h2, h3, h4, h5 {
     color: black;
     line-height: 1.2;
 }
-/* .profile {
+.profile {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -80,13 +81,63 @@ h1, h2, h3, h4, h5 {
 }
 
 .profile img {
-  width: 300px;
-  height: 300px;
+  width: 500px;
+  height: 500px;
   object-fit: cover;
   border-radius: 50%;
   border: 4px solid #00bcd4;
   box-shadow: 0 10px 25px rgba(0,0,0,0.2);
-} */
+}
+
+.contact-section {
+  display: flex;
+  height: 100vh;
+  padding: 60px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LEFT SIDE */
+.left {
+  flex: 1;
+}
+
+.left h3 {
+  font-size: 80px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.left p {
+  max-width: 500px;
+  line-height: 1.6;
+  
+}
+
+.info p {
+  margin: 15px 0;
+  font-size: 20px;
+}
+
+small {
+  display: block;
+  margin-top: 0 px;
+  letter-spacing: 2px;
+}
+
+/* RIGHT SIDE */
+.right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.right img {
+  width: 500px;
+  height: auto;
+  object-fit: cover;
+  filter: blur(1px);
+}
 
 /*BANNER SECTION*/
 .banner_main {
@@ -172,31 +223,24 @@ h1, h2, h3, h4, h5 {
 }
 
 /*MOBILE RESPONSIVE*/
-@media (max-width: 768px) {
-    .banner_main {
-        grid-template-columns: 1fr;
-        text-align: center;
-    }
-
-    .banner img {
-        border-radius: 20px;
-        height: 300px;
-    }
-
-    .banner_data h1 {
-        font-size: 36px;
-    }
-}
-
 @media (max-width: 480px) {
+
+    /* hide menu */
     .menu {
         display: none;
     }
+
+    /* show menu icon */
     .menu_icon {
-        display: none;
-        cursor:pointer;
+        display: block;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        cursor: pointer;
     }
+
     .menu_icon svg {
-    color: #111;
+        color: #ffffff;
+        font-size: 24px;
     }
 }
